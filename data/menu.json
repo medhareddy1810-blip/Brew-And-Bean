@@ -1,0 +1,16 @@
+{
+    "Coffee": {
+        "Espresso": 90,
+        "Americano": 110,
+        "Cappuccino": 140,
+        "Cafe Latte": 150
+    },
+    "Tea": {
+        "Masala Chai": 50,
+        "Green Tea": 70
+    },
+    "Snacks": {
+        "French Fries": 110,
+        "Garlic Bread": 120
+    }
+}

@@ -1,0 +1,21 @@
+[
+    {
+        "customer": "medha",
+        "phone": "6309536099",
+        "items": [
+            {
+                "item": "Cappuccino",
+                "quantity": 2,
+                "price": 140,
+                "total": 280
+            },
+            {
+                "item": "Espresso",
+                "quantity": 1,
+                "price": 90,
+                "total": 90
+            }
+        ],
+        "total": 370
+    }
+]
